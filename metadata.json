@@ -1,0 +1,6 @@
+{
+  "name": "Jazz Kang",
+  "description": "A minimal, tactile profile and interactive journal for physical discipline, intellectual inquiry, and mindful reflection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

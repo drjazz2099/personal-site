@@ -1,0 +1,57 @@
+<svg viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: 'Manrope', sans-serif; -webkit-font-smoothing: antialiased; }
+    .axis-label { font-size: 20px; font-weight: 600; fill: #244744; }
+    .block-text { font-size: 14px; font-weight: 500; fill: #ffffff; }
+    .money { font-size: 28px; font-weight: 700; fill: #244744; }
+  </style>
+  <defs>
+    <marker id="effort-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#244744" />
+    </marker>
+    <marker id="growth-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#e27679" />
+    </marker>
+  </defs>
+
+  <rect width="900" height="360" fill="#ffffff" />
+
+  <line x1="44" y1="336" x2="44" y2="26" stroke="#244744" stroke-width="2" marker-end="url(#effort-arrow)" />
+  <line x1="44" y1="320" x2="44" y2="336" stroke="#244744" stroke-width="2" marker-end="url(#effort-arrow)" />
+  <line x1="44" y1="172" x2="874" y2="172" stroke="#244744" stroke-width="2" marker-end="url(#effort-arrow)" />
+
+  <text x="60" y="44" class="axis-label">Growth Opportunity</text>
+  <text x="60" y="324" class="axis-label">Effort Saved</text>
+
+  <rect x="54" y="180" width="90" height="92" fill="#de6f73" />
+  <rect x="152" y="180" width="90" height="92" fill="#de6f73" />
+  <rect x="250" y="180" width="112" height="92" fill="#de6f73" />
+  <rect x="368" y="180" width="156" height="62" fill="#de6f73" />
+
+  <g text-anchor="middle" class="block-text">
+    <text x="99" y="230">Accounting</text>
+    <text x="197" y="230">Reporting</text>
+    <text x="306" y="222">Inventory</text>
+    <text x="306" y="242">Management</text>
+    <text x="446" y="214">Customer Care &amp;</text>
+    <text x="446" y="233">Issue Resolution</text>
+  </g>
+
+  <rect x="545" y="34" width="114" height="130" fill="#4b9a96" />
+  <rect x="665" y="84" width="114" height="80" fill="#4b9a96" />
+  <rect x="785" y="64" width="105" height="100" fill="#4b9a96" />
+
+  <g text-anchor="middle" class="block-text">
+    <text x="602" y="92">Marketing</text>
+    <text x="602" y="112">Ideas</text>
+    <text x="722" y="116">New Sales</text>
+    <text x="722" y="136">Campaigns</text>
+    <text x="837" y="114">Customer</text>
+    <text x="837" y="134">Engagement</text>
+  </g>
+
+  <path d="M405 318 C490 355, 562 281, 620 206" fill="none" stroke="#e27679" stroke-width="10" stroke-linecap="round" marker-end="url(#growth-arrow)" />
+  <text x="330" y="314" class="money">$$$</text>
+  <text x="650" y="198" class="money">$$$</text>
+</svg>

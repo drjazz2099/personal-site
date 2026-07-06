@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="100%" height="100%" viewBox="0 0 139 152" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-4385.44,-1732.79)">
+        <g transform="matrix(1,0,0,1,1920.34,1163.22)">
+            <g transform="matrix(2.31855,-1.17416e-19,1.17416e-19,2.31855,-1802.36,-641.345)">
+                <path d="M1856.09,541.61C1850.58,552.362 1843.59,570.236 1843.72,579.64C1843.74,580.489 1864.72,539.03 1877.53,525.422C1875.7,530.161 1860.66,569.128 1854.23,584.493C1870.34,562.675 1871.5,560.606 1887.2,538.374C1882.63,556.288 1877.34,564.664 1874.44,580.379C1885.33,569.002 1883.86,567.849 1895.43,557.134C1889.6,565.381 1887.39,566.943 1884.41,581.898C1889.7,575.868 1890.14,576.582 1895.63,570.577C1894.4,575.496 1894.48,575.313 1893.09,580.251C1895.13,579.07 1895.06,579.311 1896.99,577.863" style="fill:none;stroke:url(#nyzhBlueGradient);stroke-width:6.29px;"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="nyzhBlueGradient" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(53.277,0,0,59.0715,1843.71,554.957)">
+            <stop offset="0" style="stop-color:rgb(18,55,52);stop-opacity:1"/>
+            <stop offset="0.52" style="stop-color:rgb(26,74,70);stop-opacity:1"/>
+            <stop offset="1" style="stop-color:rgb(90,167,145);stop-opacity:1"/>
+        </linearGradient>
+    </defs>
+</svg>

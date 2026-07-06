@@ -1,0 +1,114 @@
+[
+  {
+    "id": "probabilistic-vs-deterministic",
+    "slug": "probabilistic-vs-deterministic",
+    "title": "Probabilistic vs. Deterministic: When to ML and When to LLM",
+    "excerpt": "The old world was clean and deterministic. The new world is probabilistic and fickle. Learn when to use traditional machine learning vs. large language models in streaming architectures.",
+    "date": "July 2, 2026",
+    "author": "Jazz Kang",
+    "readTime": "3 min read",
+    "tags": [
+      "Machine Learning",
+      "LLMs",
+      "Data Pipelines",
+      "System Architecture"
+    ],
+    "image": "/images/probabilistic-vs-deterministic.png"
+  },
+  {
+    "id": "ai-strategy-for-enterprises",
+    "slug": "ai-strategy-for-enterprises",
+    "title": "AI Strategy for Enterprises",
+    "excerpt": "Most enterprise AI initiatives stall at the prototype stage. Our client faced a critical strategic hurdle: they needed to break the link between operational volume and headcount growth, but they knew a top-down mandate would fail. Before committing capital or writing a single line of code, leadership needed a definitive, high-impact map to navigate AI’s true ROI potential and mobilize the entire organization.",
+    "date": "July 2, 2026",
+    "author": "Jazz Kang",
+    "readTime": "4 min read",
+    "tags": [
+      "AI Strategy",
+      "Enterprise AI",
+      "Autonomous Agents",
+      "ROI Roadmaps"
+    ],
+    "image": "/images/enterprise-autonomous-roi.jpg",
+    "hidden": true,
+    "isPortfolio": true
+  },
+  {
+    "id": "the-trust-in-trustless",
+    "slug": "the-trust-in-trustless",
+    "title": "The Trust in Trustless: Privacy-Enhancing Technologies for Data",
+    "excerpt": "True data security isn't about building higher walls around your database; it's about engineering systems where sharing raw data is no longer necessary.",
+    "date": "June 29, 2026",
+    "author": "Jazz Kang",
+    "readTime": "6 min read",
+    "tags": [
+      "Privacy Enhancing Tech",
+      "Zero Knowledge",
+      "Data Security",
+      "Trustless Architecture"
+    ],
+    "image": "/images/trust-in-trustless-lego.png"
+  },
+  {
+    "id": "elastic-organisations",
+    "slug": "elastic-organisations",
+    "title": "Elastic Organisations: AI to Drive Responsive Organisations",
+    "excerpt": "Discover how AI enables elastic resource management, transforming rigid organizational structures into fluid, responsive systems that adapt in real time to changing market conditions.",
+    "date": "April 14, 2025",
+    "author": "Jazz Kang",
+    "readTime": "4 min read",
+    "tags": [
+      "Organizational Agility",
+      "AI Transformation",
+      "Resource Management",
+      "Digital Innovation"
+    ],
+    "image": "/images/blog-elastic-organisations.jpeg"
+  },
+  {
+    "id": "ai-the-speed-of-things-to-come",
+    "slug": "ai-the-speed-of-things-to-come",
+    "title": "AI… The speed of things to come",
+    "excerpt": "How AI can help accomplish tasks much faster, accelerating IT development and enabling organizations to be more responsive and innovative.",
+    "date": "January 16, 2025",
+    "author": "Jazz Kang",
+    "readTime": "11 min read",
+    "tags": [
+      "AI Development",
+      "Productivity",
+      "Innovation"
+    ],
+    "image": "/images/blog-speed-of-things.jpeg"
+  },
+  {
+    "id": "evaluation-driven-pdf-parsing",
+    "slug": "evaluation-driven-pdf-parsing",
+    "title": "Evaluation-driven Approach to Document Parsing – Case Study with Legislative PDFs",
+    "excerpt": "Learn how to systematically evaluate different AI-powered PDF parsing approaches using MLflow, with a focus on legislative consultation documents for the Demokratis project.",
+    "date": "December 13, 2024",
+    "author": "Thilo Weber",
+    "readTime": "8 min read",
+    "tags": [
+      "Document Parsing",
+      "Generative AI",
+      "MLflow",
+      "Evaluation"
+    ],
+    "image": "/images/blog-pdf-parsing.jpeg"
+  },
+  {
+    "id": "ai-transformation-roadmap",
+    "slug": "ai-transformation-roadmap",
+    "title": "The AI Transformation Roadmap: From Strategy to Execution",
+    "excerpt": "Why most AI projects fail and how to create successful transformation roadmaps with a structured approach covering strategy, data foundations, talent, and iterative implementation.",
+    "date": "November 1, 2024",
+    "author": "Ashley Navaie",
+    "readTime": "7 min read",
+    "tags": [
+      "AI Strategy",
+      "Digital Transformation",
+      "Implementation"
+    ],
+    "image": "/images/blog-transformation-roadmap.jpeg"
+  }
+]

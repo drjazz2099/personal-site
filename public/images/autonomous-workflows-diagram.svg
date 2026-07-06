@@ -1,0 +1,72 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap');
+    text { font-family: 'Manrope', sans-serif; -webkit-font-smoothing: antialiased; }
+    .label-main { font-weight: 700; font-size: 10px; fill: #18443f; }
+    .label-pill { font-weight: 600; font-size: 9.5px; fill: #2e3944; }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#18443f" />
+    </marker>
+  </defs>
+
+  <!-- Central System (NYZH Green Theme) -->
+  <circle cx="380" cy="170" r="150" fill="none" stroke="#4a9c97" stroke-width="1.2" stroke-opacity="0.25" />
+
+  <!-- Integrated Intelligence Nodes (Dotted) - Shrinked and Spaced to prevent overlap -->
+  <g fill="none" stroke="#4a9c97" stroke-width="1.8" stroke-dasharray="2.5 4">
+    <circle cx="320" cy="110" r="54" />
+    <circle cx="440" cy="110" r="54" />
+    <circle cx="320" cy="230" r="54" />
+    <circle cx="440" cy="230" r="54" />
+  </g>
+
+  <!-- Node Labels (Centered precisely) -->
+  <g text-anchor="middle" class="label-main">
+    <text x="320" y="105">Sales &amp;</text>
+    <text x="320" y="119">Engagement</text>
+    
+    <text x="440" y="105">Support &amp;</text>
+    <text x="440" y="119">Admin</text>
+    
+    <text x="320" y="225">Marketing &amp;</text>
+    <text x="320" y="239">Social</text>
+    
+    <text x="440" y="225">AI Finance</text>
+    <text x="440" y="239">Reporting</text>
+  </g>
+
+  <!-- Input/Output Pills (NYZH Desaturated Theme) -->
+  <g fill="#f1f5f5" stroke="#9bb1b1" stroke-dasharray="4 4" stroke-width="1">
+    <rect x="22" y="58" rx="14" ry="14" width="130" height="42" />
+    <rect x="22" y="148" rx="14" ry="14" width="130" height="42" />
+    <rect x="22" y="238" rx="14" ry="14" width="130" height="42" />
+    <rect x="608" y="40" rx="14" ry="14" width="130" height="42" />
+    <rect x="608" y="108" rx="14" ry="14" width="130" height="42" />
+    <rect x="608" y="176" rx="14" ry="14" width="130" height="42" />
+    <rect x="608" y="244" rx="14" ry="14" width="130" height="42" />
+  </g>
+
+  <!-- Pill Labels -->
+  <g text-anchor="middle" class="label-pill">
+    <text x="87" y="84">Customer Chat</text>
+    <text x="87" y="174">CRM</text>
+    <text x="87" y="264">Analytics Agent</text>
+    <text x="673" y="66">Knowledgebase</text>
+    <text x="673" y="134">Admin Chatbot</text>
+    <text x="673" y="202">SQL Agent</text>
+    <text x="673" y="270">Reports Agent</text>
+  </g>
+
+  <!-- Connectivity (Green Arrow Palette) -->
+  <g fill="none" stroke="#18443f" stroke-width="1.5" marker-end="url(#arrowhead)" stroke-opacity="0.5">
+    <path d="M152 80 C200 80, 240 80, 265 85" />
+    <path d="M152 170 C205 170, 240 160, 265 160" />
+    <path d="M152 260 C205 260, 240 256, 265 255" />
+    <path d="M500 74 C540 58, 570 58, 608 58" />
+    <path d="M500 115 C540 115, 570 126, 608 126" />
+    <path d="M500 225 C540 215, 570 194, 608 194" />
+    <path d="M500 245 C540 255, 570 262, 608 262" />
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <!-- Outer circle -->
+  <circle cx="400" cy="400" r="380" fill="none" stroke="#d0d7de" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Inner squares/rectangles as background -->
+  <rect x="200" y="150" width="180" height="120" fill="none" stroke="#e1e8ed" stroke-width="1" opacity="0.4"/>
+  <rect x="420" y="150" width="180" height="120" fill="none" stroke="#e1e8ed" stroke-width="1" opacity="0.4"/>
+  <rect x="200" y="300" width="180" height="120" fill="none" stroke="#e1e8ed" stroke-width="1" opacity="0.4"/>
+  <rect x="420" y="300" width="180" height="120" fill="none" stroke="#e1e8ed" stroke-width="1" opacity="0.4"/>
+  <rect x="200" y="450" width="180" height="120" fill="none" stroke="#e1e8ed" stroke-width="1" opacity="0.4"/>
+  <rect x="420" y="450" width="180" height="120" fill="none" stroke="#e1e8ed" stroke-width="1" opacity="0.4"/>
+  
+  <!-- Five overlapping circles -->
+  <!-- Strategic Innovation (top) -->
+  <circle cx="400" cy="250" r="90" fill="none" stroke="#6b7280" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Governance (left) -->
+  <circle cx="320" cy="350" r="90" fill="none" stroke="#6b7280" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Industry Advisory (right) -->
+  <circle cx="480" cy="350" r="90" fill="none" stroke="#6b7280" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Strategy (bottom left) -->
+  <circle cx="320" cy="450" r="90" fill="none" stroke="#6b7280" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Organizational Change (bottom right) -->
+  <circle cx="480" cy="450" r="90" fill="none" stroke="#6b7280" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Text labels -->
+  <text x="400" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#374151">Strategic</text>
+  <text x="400" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#374151">Innovation</text>
+  
+  <text x="280" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#374151">Governance</text>
+  
+  <text x="520" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#374151">Industry</text>
+  <text x="520" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#374151">Advisory</text>
+  
+  <text x="280" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#374151">Strategy</text>
+  
+  <text x="520" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#374151">Organizational</text>
+  <text x="520" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="500" fill="#374151">Change</text>
+  
+  <!-- NYZH logo at bottom -->
+  <text x="400" y="720" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#374151">NYZH</text>
+</svg>
